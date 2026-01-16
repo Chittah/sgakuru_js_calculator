@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e4e4ef;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px;
+    border: #e9ece9 10px solid;
+}
+
+h1 {
+    color: #b70b0b;
+}
+
+.calculator {
+    background-color: #fff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    width: 300px;
+}
+
+input[type="number"] {
+    width: 50%;
+    padding: 5px;
+    margin: 10px 0px;
+    border-radius: 8px;
+    border: 5px solid #0da868;
+    font-size: 16px;
+    background-color: #ded3d5;
+    align-items: center;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+}
+
+button {
+    width: 22%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: #4CAF50;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #a04557;
+}
+
+h2 {
+    color: #1d09a1;
+}
+
+ul#history {
+    list-style-type: none;
+    padding-left: 0;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+ul#history li {
+    background: #d7d2d2;
+    margin: 5px 0;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 14px;
+}
